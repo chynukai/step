@@ -1,0 +1,17 @@
+class Tryyy:
+    def __init__(self, limit=None):
+        self.limit = None ##працює до 962 спепені
+        self.exp = 0
+        self.value = 1
+    def __iter__(self):
+        return self
+    def __next__(self):
+        if self.limit is not None and self.exp >= self.limit:
+            raise StopIteration
+        result = self.value
+        self.value *= 3
+        self.exp += 1
+        return result
+it = iter(Tryyy(10))
+for i, value in enumerate(it):
+    print(f"3^{self.exp} = {value}") ##
