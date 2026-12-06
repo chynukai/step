@@ -1,0 +1,5 @@
+import colorama
+
+print(dir(colorama))                 # імена
+help(colorama.init)                  # функції напрю Fore(як foreground) Back(bg) Style(стиль) Cursor(наскільки я розумію - зміна кольору при наведені курсору)
+print(colorama.__version__)          # версія
